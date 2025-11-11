@@ -1,6 +1,6 @@
 # Inventory Management System (Java)
 
-This is a simple inventory management system created as part of a **Programming II (OOP)** university course.
+This is a simple inventory management system created as part of a Programming II Lab university course.
 
 It allows users to manage:
 - **Products** (ID, Name, Quantity, Cost Price)
